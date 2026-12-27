@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>P. Suriya Priya | Aspiring Full Stack Developer</title>
+  <meta name="description" content="Personal developer portfolio of P. Suriya Priya, a B.Tech Information Technology student at Tagore Engineering College aspiring to become a skilled Full Stack Developer.">
+  <meta property="og:title" content="P. Suriya Priya — Aspiring Full Stack Developer">
+  <meta property="og:description" content="Passionate Information Technology student skilled in C++, Python, and Java foundations, focused on Full Stack Development.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="home">
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            B.Tech – Information Technology · Tagore Engineering College
+          </div>
+
+          <h1 class="hero-name">
+            Hi, I'm <span class="gradient-text">P. Suriya Priya</span>
+          </h1>
+
+          <p class="hero-headline">Aspiring Full Stack Developer</p>
+
+          <div class="hero-typing-row" aria-live="polite">
+            <span style="color:var(--text-muted);">&gt;_</span>
+            <span id="typed-role">Full Stack Developer</span>
+            <span class="typing-cursor" aria-hidden="true"></span>
+          </div>
+
+          <p class="hero-intro">
+            I'm a passionate Information Technology student who loves coding, exploring new technologies and building creative digital experiences.
+          </p>
+
+          <div class="btn-group">
+            <button type="button" class="btn btn-primary" data-download-resume>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download Resume
+            </button>
+            <a href="contact.html" class="btn btn-secondary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              Contact Me
+            </a>
+          </div>
+
+          <div class="hero-meta-row">
+            <span class="hero-meta-pill">Languages: <strong>C++ · Python · Java</strong></span>
+            <span class="hero-meta-pill">Focus: <strong>Full Stack Development</strong></span>
+          </div>
+        </div>
+
+        <!-- Prominent Profile Photograph Frame (Preserves Original Appearance) -->
+        <div class="photo-stage">
+          <div class="floating-chip chip-top" aria-hidden="true">
+            <span class="dot"></span>
+            <span>Full Stack · Programmer</span>
+          </div>
+
+          <div class="photo-ring-outer">
+            <div class="photo-frame no-photo" data-photo-slot="heroPhoto">
+              <div class="photo-empty-ui">
+                <div class="photo-avatar-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                </div>
+                <h3>Add Your Profile Photo</h3>
+                <p>Upload your best photograph here. Your natural appearance and facial features remain completely unaltered.</p>
+                <button type="button" class="btn btn-primary btn-sm" data-photo-trigger>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                  Upload Photo
+                </button>
+              </div>
+              <div class="photo-upload-overlay">
+                <span>Original Photo</span>
+                <div style="display:flex;gap:8px;">
+                  <button type="button" class="btn btn-ghost btn-sm" style="padding:5px 10px;font-size:0.75rem;color:#fff;border-color:rgba(255,255,255,0.3);" data-photo-trigger>Replace</button>
+                  <button type="button" class="btn btn-danger btn-sm" style="padding:5px 10px;font-size:0.75rem;" data-photo-remove>Remove</button>
+                </div>
+              </div>
+              <input type="file" accept="image/*" class="sr-only" aria-label="Upload hero profile photograph">
+            </div>
+          </div>
+
+          <div class="floating-chip chip-bottom" aria-hidden="true">
+            <span class="dot"></span>
+            <span>Tech Enthusiast</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Overview Grid -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <div class="eyebrow">Explore Portfolio</div>
+            <h2 class="section-title">Everything About My <span class="gradient-text">Developer Journey</span></h2>
+            <p class="section-sub">Navigate across dedicated sections built to showcase my academic foundation, technical skills, projects, and growth.</p>
+          </div>
+        </div>
+
+        <div class="grid grid-3">
+          <a href="about.html" class="glass-card preview-card reveal">
+            <div class="preview-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg>
+            </div>
+            <h3>About Me</h3>
+            <p>My background as a B.Tech IT student at Tagore Engineering College and my passion for building real-world software.</p>
+            <span class="card-link">Read Story &rarr;</span>
+          </a>
+
+          <a href="skills.html" class="glass-card preview-card reveal reveal-delay-1">
+            <div class="preview-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Technical Skills</h3>
+            <p>Programming foundations in C++, Python, and Java alongside core interests across Full Stack &amp; Web Development.</p>
+            <span class="card-link">View Skills &rarr;</span>
+          </a>
+
+          <a href="education.html" class="glass-card preview-card reveal reveal-delay-2">
+            <div class="preview-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <h3>Education</h3>
+            <p>My B.Tech Information Technology timeline and editable milestones as I grow my engineering expertise.</p>
+            <span class="card-link">View Timeline &rarr;</span>
+          </a>
+
+          <a href="projects.html" class="glass-card preview-card reveal">
+            <div class="preview-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="14" x="3" y="3" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>
+            </div>
+            <h3>Projects Showcase</h3>
+            <p>Clean, editable project cards with screenshot upload support, tech stacks, and GitHub repository links.</p>
+            <span class="card-link">Open Projects &rarr;</span>
+          </a>
+
+          <a href="certifications.html" class="glass-card preview-card reveal reveal-delay-1">
+            <div class="preview-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </div>
+            <h3>Certifications &amp; Events</h3>
+            <p>Dedicated space to upload certificate images for certifications, workshops, achievements, and technical events.</p>
+            <span class="card-link">View Gallery &rarr;</span>
+          </a>
+
+          <a href="interests.html" class="glass-card preview-card reveal reveal-delay-2">
+            <div class="preview-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>
+            </div>
+            <h3>My Interests</h3>
+            <p>Full Stack Development, coding, learning new technologies, software development, and creative applications.</p>
+            <span class="card-link">Explore Interests &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action Banner -->
+    <section class="section-compact">
+      <div class="container">
+        <div class="goal-banner reveal">
+          <div>
+            <div class="eyebrow" style="margin-bottom:10px;">Main Career Goal</div>
+            <h2 class="section-title" style="margin-bottom:8px;">To become a skilled <span class="gradient-text">Full Stack Developer</span></h2>
+            <p style="color:var(--text-secondary);max-width:600px;">Open to learning opportunities, collaborations, internships, and connecting with fellow developers and recruiters.</p>
+          </div>
+          <div class="btn-group">
+            <a href="contact.html" class="btn btn-primary">Get In Touch</a>
+            <a href="about.html" class="btn btn-secondary">More About Me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

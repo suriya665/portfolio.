@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | P. Suriya Priya</title>
+  <meta name="description" content="Project showcase of P. Suriya Priya featuring editable templates for Full Stack, Frontend, Backend, and Core Programming builds.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="projects">
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="eyebrow">Work &amp; Builds</div>
+        <h1 class="page-hero-title">Projects <span class="gradient-text">Showcase</span></h1>
+        <p class="page-hero-sub">Editable project slots ready for your real builds, screenshots, technology stacks, and GitHub repository links.</p>
+      </div>
+    </section>
+
+    <section class="section-compact">
+      <div class="container">
+        <div class="notice-bar reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+          <div>
+            <strong>Editable Placeholder Projects:</strong> No completed projects have been invented. Click <strong>Edit</strong> on any template card to add your own description, GitHub URL, tech stack, and upload a screenshot — or click <strong>Add Project</strong> to create a new card.
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <div class="filter-tabs" id="project-filters" role="tablist" aria-label="Filter projects by category"></div>
+          <button type="button" class="btn btn-primary btn-sm" id="add-project-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+            Add Project
+          </button>
+        </div>
+
+        <div class="grid grid-3" id="projects-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
